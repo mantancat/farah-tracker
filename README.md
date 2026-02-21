@@ -29,6 +29,7 @@ npm install
 - `DATABASE_URL` (preferred)
 - `POSTGRES_URL` (fallback, optional if `DATABASE_URL` is set)
 - optional `TRACKER_ID`
+- optional `APP_PASSWORD` (defaults to `mohmad`)
 
 3. Run dev server:
 
@@ -44,7 +45,8 @@ Open [http://localhost:3000](http://localhost:3000).
 2. Import project in Vercel.
 3. Add Neon Postgres (or Vercel's Neon integration) from the Vercel dashboard.
 4. Ensure env var `DATABASE_URL` is present.
-5. Deploy.
+5. Optional: set `APP_PASSWORD` if you want to override `mohmad`.
+6. Deploy.
 
 ## Notes
 
